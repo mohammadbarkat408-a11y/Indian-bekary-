@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>India Bakers, Patiala</title>
+<meta name="claude:search" content="A sample website made for India Bakers, a bakery and cake shop in Old Sabji Mandi, Patiala, Punjab. It has a searchable sample menu of cakes, pastries, biscuits and snacks, shop hours and an order button. Deep red and gold look. Also known as a bakery landing page.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Hind:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#2A0E10;--ink:#FFF1D6;--muted:#E0BFA4;--accent:#F2B544;--card:#3A1618;--btn:#F2B544;--btn-ink:#2A0E10;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#FFF6E3;--ink:#2A0E10;--muted:#6B4A3A;--accent:#9B1B1F;--card:#FBE3B5;--btn:#9B1B1F;--btn-ink:#FFF6E3;color-scheme:light}}
+:root[data-theme="light"]{--bg:#FFF6E3;--ink:#2A0E10;--muted:#6B4A3A;--accent:#9B1B1F;--card:#FBE3B5;--btn:#9B1B1F;--btn-ink:#FFF6E3;color-scheme:light}
+:root[data-theme="dark"]{--bg:#2A0E10;--ink:#FFF1D6;--muted:#E0BFA4;--accent:#F2B544;--card:#3A1618;--btn:#F2B544;--btn-ink:#2A0E10;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 Hind,system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:0 20px 48px}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.1;margin:0}
+.hero{padding:48px 0 32px}
+.hero h1{font-size:clamp(2.8rem,13vw,4.8rem);color:var(--accent)}
+.hero p{max-width:32ch;color:var(--muted);margin:16px 0 24px}
+.btn{display:inline-block;background:var(--btn);color:var(--btn-ink);font-weight:600;text-decoration:none;padding:13px 22px;border-radius:12px;border:0;font:inherit;font-weight:600;cursor:pointer}
+.btn[aria-disabled="true"]{opacity:.55;cursor:not-allowed}
+.btn:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;color:var(--muted)}
+.facts b{color:var(--ink)}
+section{padding:28px 0;border-top:1px solid color-mix(in srgb,var(--ink) 18%,transparent)}
+h2{font-size:1.7rem;margin-bottom:14px}
+h3{font-size:1.15rem;color:var(--accent);margin:18px 0 8px}
+.search{width:100%;padding:13px 16px;border-radius:12px;border:2px solid var(--accent);background:var(--card);color:var(--ink);font:inherit}
+.search::placeholder{color:var(--muted)}
+ul.items{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px}
+ul.items li{background:var(--card);padding:10px 14px;border-radius:10px}
+.note,.empty{color:var(--muted);margin-top:14px}
+.empty[hidden],.group[hidden]{display:none}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 18px}
+dt{color:var(--muted)}
+dd{margin:0}
+footer{margin-top:20px;padding:14px;border-radius:10px;background:var(--card);color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <h1>India Bakers</h1>
+    <p>Fresh cakes, pastries and bakes in Old Sabji Mandi, Patiala.</p>
+    <a class="btn order" href="#" id="order1">Order on Zomato</a>
+    <div class="facts"><span><b>3.5</b> on Google</span><span><b>220</b> reviews</span><span>Open until <b>9 PM</b></span></div>
+  </header>
+
+  <section>
+    <h2>Search our menu</h2>
+    <input class="search" id="q" type="search" placeholder="Search cakes, pastries, biscuits..." aria-label="Search the menu" autocomplete="off">
+    <div id="menu">
+      <div class="group"><h3>Cakes</h3><ul class="items">
+        <li>Black Forest cake</li><li>Chocolate truffle cake</li><li>Pineapple cake</li><li>Butterscotch cake</li>
+        <li>Red velvet cake</li><li>Fruit cake</li><li>Birthday cake</li><li>Anniversary cake</li><li>Multi-tier cake</li><li>Custom cake</li></ul></div>
+      <div class="group"><h3>Pastries and snacks</h3><ul class="items">
+        <li>Pineapple pastry</li><li>Chocolate pastry</li><li>Cream roll</li><li>Veg patty</li><li>Puff</li><li>Cupcake</li></ul></div>
+      <div class="group"><h3>Biscuits and cookies</h3><ul class="items">
+        <li>Cookies</li><li>Atta biscuits</li><li>Jeera biscuits</li><li>Nankhatai</li><li>Rusk</li><li>Gift box of cookies</li></ul></div>
+      <div class="group"><h3>Namkeen and dry fruits</h3><ul class="items">
+        <li>Namkeen mixture</li><li>Bhujia</li><li>Roasted nuts</li><li>Dry fruits</li><li>Packed snacks</li></ul></div>
+    </div>
+    <p class="empty" id="empty" hidden>Nothing found. Message us and we will tell you if we can make it.</p>
+    <p class="note">This is a sample menu. Your real items and prices go here.</p>
+  </section>
+
+  <section>
+    <h2>Visit or order</h2>
+    <dl>
+      <dt>Where</dt><dd>Old Sabji Mandi, Peeli Sarak, Patiala, Punjab 147001</dd>
+      <dt>Hours</dt><dd>Open until 9 PM</dd>
+      <dt>Order</dt><dd>On Zomato, or walk in</dd>
+    </dl>
+    <p style="margin-top:18px"><a class="btn order" href="#" id="order2">Order on Zomato</a></p>
+  </section>
+
+  <footer>Sample design made for India Bakers by Atif. The menu items are placeholders until you share the real menu and prices.</footer>
+</main>
+<script>
+// Paste the shop's Zomato page link between the quotes below.
+var ORDER_URL = "";
+(function(){
+  var btns = document.querySelectorAll(".order");
+  for (var i = 0; i < btns.length; i++) {
+    if (ORDER_URL) { btns[i].href = ORDER_URL; btns[i].target = "_blank"; btns[i].rel = "noopener"; }
+    else { btns[i].textContent = "Order link coming soon"; btns[i].setAttribute("aria-disabled", "true"); btns[i].addEventListener("click", function(e){ e.preventDefault(); }); }
+  }
+  var q = document.getElementById("q"), empty = document.getElementById("empty");
+  var groups = document.querySelectorAll(".group");
+  q.addEventListener("input", function(){
+    var t = q.value.trim().toLowerCase(), any = false;
+    for (var g = 0; g < groups.length; g++) {
+      var lis = groups[g].querySelectorAll("li"), shown = 0;
+      for (var k = 0; k < lis.length; k++) {
+        var ok = !t || lis[k].textContent.toLowerCase().indexOf(t) > -1;
+        lis[k].style.display = ok ? "" : "none";
+        if (ok) shown++;
+      }
+      groups[g].hidden = shown === 0;
+      if (shown) any = true;
+    }
+    empty.hidden = any;
+  });
+})();
+</script>
+</body>
+</html>
